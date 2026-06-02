@@ -1,0 +1,16 @@
+{
+  "name": "student-portfolio-generator",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Generate a student portfolio website from JSON input",
+  "bin": {
+    "spg": "generate.js"
+  },
+  "scripts": {
+    "generate": "node generate.js sample.json output",
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}

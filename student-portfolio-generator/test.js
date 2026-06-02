@@ -1,0 +1,6 @@
+const { execSync } = require('child_process')
+const fs = require('fs')
+console.log('Generating...')
+execSync('node generate.js sample.json out', { stdio: 'inherit' })
+if (!fs.existsSync('out/index.html')) throw new Error('index.html missing')
+console.log('OK')

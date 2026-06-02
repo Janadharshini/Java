@@ -1,0 +1,10 @@
+{
+  "name": "Jane Student",
+  "email": "jane.student@example.com",
+  "bio": "Computer Science student interested in web development and machine learning.",
+  "skills": ["JavaScript","TypeScript","Python","React"],
+  "projects": [
+    {"title":"Portfolio Site","description":"A personal portfolio built with Vite."},
+    {"title":"ML Project","description":"Classification model for images."}
+  ]
+}

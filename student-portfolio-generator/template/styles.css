@@ -1,0 +1,7 @@
+body{font-family:Arial,Helvetica,sans-serif;background:#f4f6f8;margin:0;padding:24px}
+.card{max-width:700px;margin:24px auto;background:#fff;padding:28px;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,0.08)}
+h1{margin:0 0 4px 0}
+.muted{color:#6b7785;margin:0 0 12px 0}
+.bio{font-size:15px}
+ul{margin-top:8px}
+li{margin-bottom:6px}
